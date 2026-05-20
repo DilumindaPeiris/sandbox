@@ -1,4 +1,4 @@
-# sandbox
+# sandbox:)
 # 🎯 GitHub Badge Sandbox 
 
 Welcome to your badge hunting ground! This repository is a safe place to practice git actions, test changes, and unlock GitHub Achievements.
